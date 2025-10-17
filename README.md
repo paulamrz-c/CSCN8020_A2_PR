@@ -1,4 +1,4 @@
-# 🚖 CSCN8020 - Assignment 2  
+# CSCN8020 - Assignment 2  
 
 Welcome to my repository for **Assignment 2 of CSCN8020**.  
 
@@ -6,7 +6,7 @@ This project implements and analyzes the **Q-Learning algorithm** on the `Taxi-v
 
 ---
 
-## 📓 Repository Content  
+##  Repository Content  
 
 - **Main Notebook**  
   `Assignment 2 -Taxi Q-Learning.ipynb`  
@@ -78,7 +78,8 @@ After running multiple experiments, the following conclusions were reached:
 
 ---
 
-## 🧠 Technical Notes  
+##  Technical Notes  
+
 
 - **Environment:** `Taxi-v3` from Gymnasium (`gymnasium[toy_text]`)  
 - **Hyperparameters:**  
